@@ -1,6 +1,6 @@
 # Aura Pro
 
-**Aura Pro** is a modern, customizable hardware telemetry dashboard and floating desktop overlay for Windows 10 and Windows 11. Built with glassmorphism styling and low-overhead native sensor polling, it turns any secondary monitor into a sleek, live system command center—or floats seamlessly over your primary screen while you game, stream, or work.
+**Aura Pro** is a modern, customizable hardware telemetry dashboard and floating desktop overlay for Windows 10 and Windows 11. Built with glassmorphism styling and low-overhead native sensor polling, it turns any secondary monitor into a sleek, live system command center or floats seamlessly over your primary screen while you game, stream, or work.
 
 <img width="2559" height="1393" alt="1" src="https://github.com/user-attachments/assets/b7bcc311-1016-45b1-b974-88f6a4247cef" />
 *Grid View — Real-time CPU, GPU, RAM, disk, network, weather, and FPS gauges over a custom wallpaper.*
