@@ -1,0 +1,30 @@
+AURA PRO — THIRD-PARTY OPEN-SOURCE NOTICES
+==========================================
+Aura Pro (Copyright © 2026 M. Faheem Khan — https://www.auraproapp.com) uses or
+interacts with the following third-party software and services. Their respective
+copyright notices and licenses apply to those components:
+
+1. Electron (https://www.electronjs.org/)
+   License: MIT License
+   Copyright (c) Electron contributors & GitHub Inc.
+
+2. Node.js & Chromium (bundled within Electron)
+   Licenses: MIT / BSD-3-Clause and component open-source licenses.
+
+3. Intel PresentMon (https://github.com/GameTechDev/PresentMon)
+   License: MIT License
+   Copyright (C) Intel Corporation
+   (Full license files are preserved inside the application's bin/ folder as
+   PresentMon-LICENSE.txt and PresentMon-THIRD_PARTY.txt.)
+
+4. LibreHardwareMonitorLib & HidSharp (used for optional Admin sensor access)
+   - LibreHardwareMonitorLib: Mozilla Public License 2.0 (MPL-2.0)
+   - HidSharp: Apache License 2.0
+
+5. Open-Meteo Weather & Geocoding API (https://open-meteo.com/)
+   Used when the Weather widget is enabled to fetch current conditions for the
+   user's selected city.
+
+6. Bundled Fonts (Plus Jakarta Sans, Space Grotesk, JetBrains Mono, Orbitron,
+   Rajdhani, Fraunces)
+   License: SIL Open Font License (OFL) 1.1.
