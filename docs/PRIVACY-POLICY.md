@@ -20,7 +20,7 @@ When the Weather widget is active or you search for a city, Aura Pro sends only 
 - **Payments:** Checkout, billing details, and tax compliance are handled directly by **Polar Software, Inc.** as Merchant of Record under Polar's Privacy Policy (`https://polar.sh/legal/privacy`). We never see or store your full payment card details.
 
 ## 5. Website & Distribution Infrastructure
-Our official website (`https://www.auraproapp.com`) sets zero tracking cookies and runs no third-party ad or analytics scripts. Cloudflare Pages (web hosting) and GitHub Releases (binary delivery) process standard HTTP connection metadata such as IP addresses for security and CDN delivery under their respective privacy policies.
+Our official website (`https://www.auraproapp.com`) sets zero tracking cookies and runs no third-party ad or analytics scripts. Microsoft Store (signed app delivery), Cloudflare Pages (web hosting), and GitHub Releases (standalone binary delivery) process standard HTTP connection metadata such as IP addresses for security and CDN delivery under their respective privacy policies.
 
 ## 6. Contact
 For privacy inquiries, email **support@auraproapp.com**.

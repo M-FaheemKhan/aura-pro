@@ -6,15 +6,16 @@
 
 <br />
 
+[![Microsoft Store](https://img.shields.io/badge/Microsoft_Store-Free_Download-0078d4?style=for-the-badge&logo=microsoft&logoColor=white)](https://apps.microsoft.com/detail/9N6H28S1TZHR)
 [![Website](https://img.shields.io/badge/Website-auraproapp.com-48cae4?style=for-the-badge&logo=googlechrome&logoColor=0b111b)](https://www.auraproapp.com)
-[![Download](https://img.shields.io/badge/Download-Windows_10_%26_11_(64--bit)-2563eb?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/M-FaheemKhan/aura-pro/releases/latest)
+[![Direct Download](https://img.shields.io/badge/Direct_.exe-Windows_10_%26_11_(64--bit)-2563eb?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/M-FaheemKhan/aura-pro/releases/latest)
 [![Unlock Pro](https://img.shields.io/badge/Aura_Pro-$4.99_One--Time-f97316?style=for-the-badge&logo=sparkles&logoColor=white)](https://buy.polar.sh/polar_cl_TyhZU7yf2KoXNbCQpHIPyFJRklHSGnie5cYUf1cp6Ez)
 [![Zero Admin](https://img.shields.io/badge/Zero--Admin-Ready-22c55e?style=for-the-badge)](#zero-admin--optional-admin-sensors)
 
-**A sleek, low-overhead Windows hardware telemetry dashboard and click-through floating overlay.**<br />
+**A sleek, low-overhead Windows 10 & 11 hardware telemetry dashboard, mini sensor panel, and click-through gaming overlay.**<br />
 *Private by design — zero accounts, zero ads, and zero hardware data ever leaves your PC.*
 
-[Official Website](https://www.auraproapp.com) · [Download Free](#download-windows-64-bit) · [12 Themes](#12-built-in-themes) · [Free vs. Pro](#free-vs-aura-pro) · [Quick Start](#quick-start--user-guide) · [Support](mailto:support@auraproapp.com)
+[Microsoft Store](https://apps.microsoft.com/detail/9N6H28S1TZHR) · [Official Website](https://www.auraproapp.com) · [Direct Downloads](#download-windows-64-bit) · [12 Themes](#12-built-in-themes) · [Free vs. Pro](#free-vs-aura-pro) · [Quick Start](#quick-start--user-guide) · [Support](mailto:support@auraproapp.com)
 
 </div>
 
@@ -30,12 +31,13 @@
 
 ## Download (Windows 64-bit)
 
-Always points to the latest verified release automatically:
+Choose your preferred installation channel (your optional $4.99 Polar Pro key works identically across all three):
 
-| Package | Best For | Direct Download |
+| Channel | Best For | Official Link |
 | :--- | :--- | :--- |
-| **Windows Installer** *(Recommended)* | Daily use · Per-user install (no Admin required), Start Menu shortcuts & Launch at Startup | **[Download `AuraPro-Setup.exe`](https://github.com/M-FaheemKhan/aura-pro/releases/latest/download/AuraPro-Setup.exe)** |
-| **Portable Build** | Zero installation · Run directly from Desktop, any folder, or a USB drive | **[Download `AuraPro-Portable.exe`](https://github.com/M-FaheemKhan/aura-pro/releases/latest/download/AuraPro-Portable.exe)** |
+| **Microsoft Store** *(Easiest)* | **Zero SmartScreen prompts** · Signed Store container & automatic background updates | **[Get on Microsoft Store](https://apps.microsoft.com/detail/9N6H28S1TZHR)** |
+| **Windows Installer** | Standalone per-user install (no Admin required), Start Menu shortcuts & Launch at Startup | **[Download `AuraPro-Setup.exe`](https://github.com/M-FaheemKhan/aura-pro/releases/latest/download/AuraPro-Setup.exe)** |
+| **Portable Build** | Zero installation · Single-file `.exe` to run directly from Desktop, any folder, or a USB drive | **[Download `AuraPro-Portable.exe`](https://github.com/M-FaheemKhan/aura-pro/releases/latest/download/AuraPro-Portable.exe)** |
 
 > **All Releases & SHA-256 Checksums:** Available on the **[Releases Page](https://github.com/M-FaheemKhan/aura-pro/releases/latest)** and **[www.auraproapp.com](https://www.auraproapp.com)**.
 
@@ -61,7 +63,7 @@ Always points to the latest verified release automatically:
 
 ## 12 Built-In Themes
 
-Try all 12 themes interactively on your browser right now at **[www.auraproapp.com/#themes](https://www.auraproapp.com/#themes)**:
+Try all 12 themes interactively in your browser right now at **[www.auraproapp.com/#themes](https://www.auraproapp.com/#themes)**:
 
 <p align="center">
   <a href="https://www.auraproapp.com/#themes">
@@ -105,13 +107,13 @@ Aura Free works indefinitely with zero time limits or watermarks. **Aura Pro** i
 ## Quick Start & User Guide
 
 ### 1. Installation & First Launch
-1. Download and run **`AuraPro-Setup.exe`** (or launch **`AuraPro-Portable.exe`** directly).
-2. If Windows SmartScreen displays *"Windows protected your PC"* (common for independent Windows apps without a commercial EV signing certificate), click **More info → Run anyway**—always verify you downloaded from **[auraproapp.com](https://www.auraproapp.com)** or this official repository.
+1. Install from the **[Microsoft Store](https://apps.microsoft.com/detail/9N6H28S1TZHR)** for zero SmartScreen prompts, or run **`AuraPro-Setup.exe`** / **`AuraPro-Portable.exe`** directly from GitHub Releases.
+2. If Windows SmartScreen displays *"Windows protected your PC"* on standalone `.exe` downloads (common for independent Windows apps without a $400+/yr EV certificate), click **More info → Run anyway**—or verify SHA-256 checksums on the [Releases page](https://github.com/M-FaheemKhan/aura-pro/releases/latest).
 3. Click **Settings** (top-right pill) or press **`Ctrl + ,`** to customize layouts, themes, widgets, and alerts.
 
 ### 2. Setting Up Mini Mode & Ghost Mode
 - Click **Mini** in the top bar (or press **`Ctrl + Shift + M`**) to launch the floating overlay.
-- **Dual-Monitor Setup:** Drag the Mini window onto your secondary display, open **Settings → Mini**, choose **Dock**, **Pill**, or **Gauges**, and toggle **Lock Position** + **Always on Top**.
+- **Dual-Monitor / Mini Case Screen Setup:** Drag the Mini window (or main canvas using `1920×420`, `1920×160`, or `480×1920` presets) onto your secondary display, open **Settings → Mini**, choose **Dock**, **Pill**, or **Gauges**, and toggle **Lock Position** + **Always on Top**.
 - **Single-Monitor Gaming:** Press **`Ctrl + Shift + G`** to toggle **Ghost Mode** so mouse clicks pass straight through the overlay into your game.
 
 <p align="center">
@@ -146,6 +148,14 @@ Aura Pro runs cleanly out of the box **without Administrator privileges**:
 
 ---
 
+## Comparisons & Setup Guides
+
+- **[Aura Pro vs. MSI Afterburner & RTSS](https://www.auraproapp.com/vs-msi-afterburner/)**
+- **[Aura Pro vs. HWiNFO64 & Rainmeter](https://www.auraproapp.com/vs-hwinfo/)**
+- **[Windows 10 & 11 Sensor Panel Setup Guide](https://www.auraproapp.com/windows-11-sensor-panel/)**
+
+---
+
 ## System Requirements
 
 - **OS:** Windows 10 or Windows 11 (64-bit)
@@ -153,10 +163,12 @@ Aura Pro runs cleanly out of the box **without Administrator privileges**:
 
 ---
 
-## Legal, Privacy & Support
+## Legal, Security, Privacy & Support
 
 - **Official Website:** [https://www.auraproapp.com](https://www.auraproapp.com)
+- **Microsoft Store:** [https://apps.microsoft.com/detail/9N6H28S1TZHR](https://apps.microsoft.com/detail/9N6H28S1TZHR)
+- **Trustpilot Reviews:** [https://www.trustpilot.com/review/auraproapp.com](https://www.trustpilot.com/review/auraproapp.com)
 - **Support & License Help:** [support@auraproapp.com](mailto:support@auraproapp.com)
-- **Documentation:** [Privacy Policy](./docs/PRIVACY-POLICY.md) · [Terms & EULA](./docs/EULA.md) · [Third-Party Notices](./docs/THIRD-PARTY-NOTICES.txt) · [License](./LICENSE)
+- **Documentation:** [Security Policy](./SECURITY.md) · [Privacy Policy](./docs/PRIVACY-POLICY.md) · [Terms & EULA](./docs/EULA.md) · [Third-Party Notices](./docs/THIRD-PARTY-NOTICES.txt) · [License](./LICENSE)
 
-*Copyright © 2026 M. Faheem Khan. All rights reserved. Official releases are published exclusively via [auraproapp.com](https://www.auraproapp.com) and [github.com/M-FaheemKhan/aura-pro](https://github.com/M-FaheemKhan/aura-pro).*
+*Copyright © 2026 M. Faheem Khan. All rights reserved. Official releases are published exclusively via the [Microsoft Store](https://apps.microsoft.com/detail/9N6H28S1TZHR), [auraproapp.com](https://www.auraproapp.com), and [github.com/M-FaheemKhan/aura-pro](https://github.com/M-FaheemKhan/aura-pro).*

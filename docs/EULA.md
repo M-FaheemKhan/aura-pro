@@ -3,6 +3,7 @@
 **Effective Date:** December 1, 2026  
 **Copyright © 2026 M. Faheem Khan. All rights reserved.**  
 **Official Website:** https://www.auraproapp.com  
+**Microsoft Store:** https://apps.microsoft.com/detail/9N6H28S1TZHR  
 **Official GitHub:** https://github.com/M-FaheemKhan/aura-pro  
 **Support:** support@auraproapp.com
 
