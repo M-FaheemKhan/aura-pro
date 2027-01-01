@@ -1,104 +1,159 @@
 <div align="center">
 
-<a href="https://www.auraproapp.com">
-  <img src="./assets/banner.png" alt="Aura Pro — Windows 10 & 11 Hardware Telemetry & Floating Overlay" width="100%" />
-</a>
+# Aura Pro
+
+**A lightweight, local-first hardware monitor, PC case sensor panel, and click-through gaming FPS overlay for Windows 10 & 11.**
+
+[![Windows 10/11](https://img.shields.io/badge/Windows-10%20%2F%2011%20(64--bit)-0078D4?style=for-the-badge&logo=windows11&logoColor=white)](#download-windows-64-bit)
+[![Microsoft Store](https://img.shields.io/badge/Microsoft_Store-Free-0A66C2?style=for-the-badge&logo=microsoft&logoColor=white)](https://apps.microsoft.com/detail/9N6H28S1TZHR)
+[![WinGet](https://img.shields.io/badge/WinGet-MFaheemKhan.AuraPro-107C10?style=for-the-badge&logo=windows-terminal&logoColor=white)](https://github.com/microsoft/winget-pkgs/pull/494605)
+[![GitHub Releases](https://img.shields.io/github/v/release/M-FaheemKhan/aura-pro?style=for-the-badge&label=Latest%20Release&color=24292F)](https://github.com/M-FaheemKhan/aura-pro/releases/latest)
+[![Website](https://img.shields.io/badge/Website-auraproapp.com-111827?style=for-the-badge&logo=googlechrome&logoColor=white)](https://www.auraproapp.com/)
+
+[Official Website](https://www.auraproapp.com/) · [Microsoft Store](https://apps.microsoft.com/detail/9N6H28S1TZHR) · [GitHub Releases](https://github.com/M-FaheemKhan/aura-pro/releases/latest) · [12 Themes](#12-built-in-themes) · [Free vs. Pro](#free-vs-aura-pro) · [Quick Start](#quick-start--user-guide)
 
 <br />
 
-[![Microsoft Store](https://img.shields.io/badge/Microsoft_Store-Free_Download-0078d4?style=for-the-badge&logo=microsoft&logoColor=white)](https://apps.microsoft.com/detail/9N6H28S1TZHR)
-[![Website](https://img.shields.io/badge/Website-auraproapp.com-48cae4?style=for-the-badge&logo=googlechrome&logoColor=0b111b)](https://www.auraproapp.com)
-[![Direct Download](https://img.shields.io/badge/Direct_.exe-Windows_10_%26_11_(64--bit)-2563eb?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/M-FaheemKhan/aura-pro/releases/latest)
-[![Unlock Pro](https://img.shields.io/badge/Aura_Pro-$4.99_One--Time-f97316?style=for-the-badge&logo=sparkles&logoColor=white)](https://buy.polar.sh/polar_cl_TyhZU7yf2KoXNbCQpHIPyFJRklHSGnie5cYUf1cp6Ez)
-[![Zero Admin](https://img.shields.io/badge/Zero--Admin-Ready-22c55e?style=for-the-badge)](#zero-admin--optional-admin-sensors)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/theme-01-glass.webp">
+  <source media="(prefers-color-scheme: light)" srcset="assets/theme-10-paper.webp">
+  <img alt="Aura Pro — Windows Hardware Monitor Dashboard" src="assets/theme-01-glass.webp" width="100%">
+</picture>
 
-**A sleek, low-overhead Windows 10 & 11 hardware telemetry dashboard, mini sensor panel, and click-through gaming overlay.**<br />
-*Private by design — zero accounts, zero ads, and zero hardware data ever leaves your PC.*
-
-[Microsoft Store](https://apps.microsoft.com/detail/9N6H28S1TZHR) · [Official Website](https://www.auraproapp.com) · [Direct Downloads](#download-windows-64-bit) · [12 Themes](#12-built-in-themes) · [Free vs. Pro](#free-vs-aura-pro) · [Quick Start](#quick-start--user-guide) · [Support](mailto:support@auraproapp.com)
+*Aura Pro — 18 live hardware sensors, 12 curated themes, secondary-screen sensor panels, and click-through gaming overlays with under 1% idle CPU.*
 
 </div>
 
 ---
 
-<p align="center">
-  <img width="2559" height="1393" alt="Aura Pro Grid View over custom wallpaper" src="https://github.com/user-attachments/assets/b7bcc311-1016-45b1-b974-88f6a4247cef" />
-  <br />
-  <em>Grid View — Real-time CPU, GPU, RAM, disk, network, weather, and FPS gauges over a custom wallpaper.</em>
-</p>
-
----
-
 ## Download (Windows 64-bit)
 
-Choose your preferred installation channel (your optional $4.99 Polar Pro key works identically across all three):
+**Quick install via Windows Package Manager (WinGet):**
+
+```powershell
+winget install --id MFaheemKhan.AuraPro -e
+```
+
+Or choose your preferred distribution channel below:
 
 | Channel | Best For | Official Link |
 | :--- | :--- | :--- |
-| **Microsoft Store** *(Easiest)* | **Zero SmartScreen prompts** · Signed Store container & automatic background updates | **[Get on Microsoft Store](https://apps.microsoft.com/detail/9N6H28S1TZHR)** |
-| **Windows Installer** | Standalone per-user install (no Admin required), Start Menu shortcuts & Launch at Startup | **[Download `AuraPro-Setup.exe`](https://github.com/M-FaheemKhan/aura-pro/releases/latest/download/AuraPro-Setup.exe)** |
-| **Portable Build** | Zero installation · Single-file `.exe` to run directly from Desktop, any folder, or a USB drive | **[Download `AuraPro-Portable.exe`](https://github.com/M-FaheemKhan/aura-pro/releases/latest/download/AuraPro-Portable.exe)** |
+| **Microsoft Store** *(Recommended)* | Automatic updates, zero SmartScreen prompts, and seamless Windows integration. | [Get on Microsoft Store](https://apps.microsoft.com/detail/9N6H28S1TZHR) |
+| **WinGet (CLI)** | Fast terminal installs and updates via PowerShell or Windows Terminal. | `winget install --id MFaheemKhan.AuraPro -e` |
+| **Windows Installer** | Standard standalone `.exe` setup with Start Menu shortcuts (`AuraPro-Setup.exe`). | [Download Latest Release](https://github.com/M-FaheemKhan/aura-pro/releases/latest) |
+| **Portable Build** | Zero installation—run directly from any folder or USB drive (`AuraPro-Portable.exe`). | [Download Portable Build](https://github.com/M-FaheemKhan/aura-pro/releases/latest) |
 
-> **All Releases & SHA-256 Checksums:** Available on the **[Releases Page](https://github.com/M-FaheemKhan/aura-pro/releases/latest)** and **[www.auraproapp.com](https://www.auraproapp.com)**.
+> **Checksum Verification:** SHA-256 hashes for all standalone releases are published on the [Releases page](https://github.com/M-FaheemKhan/aura-pro/releases/latest).
+
+---
+
+## Designed for Your Desktop, Your Game, and Your Case
+
+<table>
+  <tr>
+    <td width="50%" align="center">
+      <img src="assets/feat-overview.webp" alt="Aura Pro Overview Layout" width="100%">
+      <br /><sub><b>Overview Layout</b> — Detailed CPU & GPU telemetry with live sparklines and core system vitals.</sub>
+    </td>
+    <td width="50%" align="center">
+      <img src="assets/feat-mini.webp" alt="Aura Pro Floating Mini & Pill Modes" width="100%">
+      <br /><sub><b>Floating Mini & Pill Modes</b> — Compact overlays that stay pinned over your workspace or second display.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <img src="assets/feat-case.webp" alt="Aura Pro PC Case Sensor Panel" width="100%">
+      <br /><sub><b>PC Case Sensor Panels</b> — Purpose-built presets for ultrawide and mini displays (1920×480, 1920×160, 480×1920).</sub>
+    </td>
+    <td width="50%" align="center">
+      <img src="assets/feat-gauges.webp" alt="Aura Pro Dial Gauges" width="100%">
+      <br /><sub><b>4 Gauge Styles</b> — Switch cleanly between Ring, Dial, Bar, and Clean layouts with real-time sparklines.</sub>
+    </td>
+  </tr>
+</table>
+
+<p align="center">
+  <img src="assets/guide-afterburner.webp" alt="Aura Pro Click-Through Gaming FPS Overlay" width="90%">
+  <br /><sub><b>Click-Through Gaming Overlay (Ghost Mode)</b> — Track CPU, GPU, RAM, and PresentMon FPS in-game without intercepting mouse clicks.</sub>
+</p>
 
 ---
 
 ## Key Features
 
-- **Dedicated Secondary-Screen & Floating Mini Mode (`Ctrl + Shift + M`):** Dock a compact, always-on-top telemetry bar on your second monitor—choose between **Dock (Slim Rows)**, **Pill (Rounded Capsule)**, or **Gauges (Compact Cards)**.
-- **Click-Through Ghost Mode (`Ctrl + Shift + G`):** Gaming on a single monitor? Toggle Ghost Mode so mouse clicks pass straight through the overlay into borderless fullscreen games without hooking game files.
-- **18 Live Hardware & Desktop Sensors:** Real-time CPU load & boost clock (GHz), GPU 3D load & VRAM, RAM, SSD/HDD usage, network Down/Up throughput, laptop battery, local weather, clock—plus CPU/GPU pin temps, fan RPM, power draw, and live game FPS (Intel PresentMon) when supported.
-- **Multiple Layouts & 4 Gauge Styles:** Switch seamlessly between **Overview (Hero + Sparklines)**, **Grid**, **Split**, and **Ticker** views with **Ring (270° Arc)**, **Dial**, **Bar**, or **Clean** readouts—plus dedicated presets for secondary sensor panels (`1920×420`, `1920×160`, `480×1920`).
-- **12 Curated Themes & Glass Customization:** Pick from 9 Dark and 3 Light themes or craft a custom hex palette, import wallpapers with automatic accent-color extraction, and fine-tune card opacity, glass blur, and typography.
-- **Smart Alerts with Game Auto-Mute:** Get notified for sustained high temperatures, memory pressure, or low disk space—automatically muted while fullscreen apps or games are active.
-- **100% Local & Private:** No user accounts, no telemetry tracking, and no ads. Weather queries only your chosen city via Open-Meteo and caches results offline.
-
-<p align="center">
-  <img width="2559" height="1388" alt="Aura Pro Detailed Telemetry Layout with live sparklines" src="https://github.com/user-attachments/assets/fbe0914e-8edd-4cbd-a54d-b8a6d28a64a1" />
-  <br />
-  <em>Overview / Detailed Layout — Expanded CPU and GPU hero cards with live sparkline curves alongside RAM, disk, network, and FPS metrics.</em>
-</p>
+- **18 Live Hardware Sensors:** Monitor CPU temperature, load, boost clock, wattage, and fan RPM; GPU temperature, load, clock, VRAM, and wattage; RAM usage, disk space & temps, network up/down speed, battery, weather, clock, and in-game FPS.
+- **Multiple Layouts & 4 Gauge Styles:** Switch between **Overview**, **Grid**, **Split**, and **Ticker** layouts with **Ring**, **Dial**, **Bar**, and **Clean** gauge styles.
+- **Floating Mini Mode & Click-Through Ghost Mode:** Launch a slim floating **Dock**, **Pill**, or **Gauges** overlay (`Ctrl + Shift + M`), and toggle **Ghost Mode** (`Ctrl + Shift + G`) so clicks pass straight through into your game.
+- **Built for Secondary & PC Case Displays:** Dedicated canvas presets (`1920×480`, `1920×160`, `480×1920`) with **Lock Position** and **Always on Top** for 5"–8.8" internal case screens and desk monitors.
+- **Local-First & Lightweight:** Telemetry runs 100% locally with **under 1% idle CPU** and **zero accounts or usage tracking**. *(Optional weather lookups and Polar Pro license activation only connect when used—see the [Privacy Policy](https://www.auraproapp.com/privacy/).)*
+- **Zero-Admin by Default:** Works cleanly out of the box without Administrator privileges, with one-click optional elevation for deep hardware sensors and PresentMon FPS capture.
 
 ---
 
-## 12 Built-In Themes
+## 12 Built-in Themes
 
-Try all 12 themes interactively in your browser right now at **[www.auraproapp.com/#themes](https://www.auraproapp.com/#themes)**:
+Aura Pro includes **9 Dark** and **3 Light** handcrafted themes, plus custom wallpapers and automatic wallpaper accent matching in Pro.
 
-<p align="center">
-  <a href="https://www.auraproapp.com/#themes">
-    <img src="./assets/themes-showcase.webp" alt="Aura Pro 12 Built-In Dark and Light Themes" width="100%" />
-  </a>
-</p>
+<table>
+  <tr>
+    <td width="25%" align="center"><img src="assets/theme-01-glass.webp" alt="Aura Glass"><br /><sub><b>Aura Glass</b> (Free)</sub></td>
+    <td width="25%" align="center"><img src="assets/theme-07-synth.webp" alt="Aura Synth"><br /><sub><b>Aura Synth</b> (Pro)</sub></td>
+    <td width="25%" align="center"><img src="assets/theme-08-crimson.webp" alt="Aura Crimson"><br /><sub><b>Aura Crimson</b> (Pro)</sub></td>
+    <td width="25%" align="center"><img src="assets/theme-10-paper.webp" alt="Aura Paper"><br /><sub><b>Aura Paper</b> (Free)</sub></td>
+  </tr>
+</table>
 
-<p align="center">
-  <img width="2559" height="1380" alt="Aura Pro Style and Theme Customization panel" src="https://github.com/user-attachments/assets/74bea344-e3b1-4f1a-b15f-04caf3e0bbea" />
-  <br />
-  <em>Live Style &amp; Theme Customization — Switch themes, import custom wallpapers, and fine-tune glass blur, opacity, and dial scale in real time.</em>
-</p>
+<details>
+<summary><b>View all 12 built-in themes (9 Dark · 3 Light)</b></summary>
+<br />
+
+<table>
+  <tr>
+    <td width="33%" align="center"><img src="assets/theme-01-glass.webp" alt="01 Glass"><br /><sub>01 · Aura Glass</sub></td>
+    <td width="33%" align="center"><img src="assets/theme-02-obsidian.webp" alt="02 Obsidian"><br /><sub>02 · Aura Obsidian</sub></td>
+    <td width="33%" align="center"><img src="assets/theme-03-slate.webp" alt="03 Slate"><br /><sub>03 · Aura Slate</sub></td>
+  </tr>
+  <tr>
+    <td width="33%" align="center"><img src="assets/theme-04-frost.webp" alt="04 Frost"><br /><sub>04 · Aura Frost</sub></td>
+    <td width="33%" align="center"><img src="assets/theme-05-ember.webp" alt="05 Ember"><br /><sub>05 · Aura Ember</sub></td>
+    <td width="33%" align="center"><img src="assets/theme-06-pine.webp" alt="06 Pine"><br /><sub>06 · Aura Pine</sub></td>
+  </tr>
+  <tr>
+    <td width="33%" align="center"><img src="assets/theme-07-synth.webp" alt="07 Synth"><br /><sub>07 · Aura Synth</sub></td>
+    <td width="33%" align="center"><img src="assets/theme-08-crimson.webp" alt="08 Crimson"><br /><sub>08 · Aura Crimson</sub></td>
+    <td width="33%" align="center"><img src="assets/theme-09-gold.webp" alt="09 Gold"><br /><sub>09 · Aura Gold</sub></td>
+  </tr>
+  <tr>
+    <td width="33%" align="center"><img src="assets/theme-10-paper.webp" alt="10 Paper"><br /><sub>10 · Aura Paper (Light)</sub></td>
+    <td width="33%" align="center"><img src="assets/theme-11-sand.webp" alt="11 Sand"><br /><sub>11 · Aura Sand (Light)</sub></td>
+    <td width="33%" align="center"><img src="assets/theme-12-mist.webp" alt="12 Mist"><br /><sub>12 · Aura Mist (Light)</sub></td>
+  </tr>
+</table>
+
+</details>
 
 ---
 
 ## Free vs. Aura Pro
 
-Aura Free works indefinitely with zero time limits or watermarks. **Aura Pro** is a single **$4.99 one-time payment** (no subscriptions) processed securely via Polar—each license key unlocks up to **2 personal Windows PCs**.
+**Aura Free** works indefinitely with zero time limits or watermarks. **Aura Pro** is a single **$4.99 one-time payment** (no subscriptions) processed securely via Polar—each license key unlocks up to **2 personal Windows PCs**.
 
 | Feature | Aura Free ($0 Forever) | Aura Pro ($4.99 One-Time) |
 | :--- | :---: | :---: |
 | Live CPU, GPU, RAM, Disk, Network, Battery, Weather & Clock | ✅ | ✅ |
 | Overview & Grid Layouts + All 4 Gauge Styles (Ring, Dial, Bar, Clean) | ✅ | ✅ |
 | 3 Core Themes (*Aura Glass*, *Aura Obsidian*, *Aura Paper*) | ✅ | ✅ |
-| Floating **Mini Dock** Overlay + Preset Thermal / RAM / Disk Alerts | ✅ | ✅ |
-| **Pill** & **Gauges** Mini Modes + Mini Wallpaper Surfaces | — | ✅ |
-| **Click-Through Ghost Mode** (`Ctrl + Shift + G`) | — | ✅ |
-| **All 12 Curated Themes** (9 Dark + 3 Light) + **Custom Palette Picker** | — | ✅ |
-| **Custom Wallpapers** & Automatic Wallpaper Accent Matching | — | ✅ |
-| **Split & Ticker** Layouts + **4 Extra Display / Cockpit Fonts** | — | ✅ |
-| **Custom Alert Rules** & **In-Game FPS (Intel PresentMon)** | — | ✅ |
+| Floating Mini Dock Overlay + Preset Thermal / RAM / Disk Alerts | ✅ | ✅ |
+| Pill & Gauges Mini Modes + Mini Wallpaper Surfaces | — | ✅ |
+| Click-Through Ghost Mode (`Ctrl + Shift + G`) | — | ✅ |
+| All 12 Curated Themes (9 Dark + 3 Light) + Custom Palette Picker | — | ✅ |
+| Custom Wallpapers & Automatic Wallpaper Accent Matching | — | ✅ |
+| Split & Ticker Layouts + 4 Extra Display / Cockpit Fonts | — | ✅ |
+| Custom Alert Rules & In-Game FPS (Intel PresentMon) | — | ✅ |
 
 <div align="center">
 
-**[★ Unlock Aura Pro — $4.99 One-Time (2 PCs via Polar)](https://buy.polar.sh/polar_cl_TyhZU7yf2KoXNbCQpHIPyFJRklHSGnie5cYUf1cp6Ez)**
+[**★ Unlock Aura Pro — $4.99 One-Time (2 PCs via Polar)**](https://www.auraproapp.com/#pricing)
 
 </div>
 
@@ -107,20 +162,14 @@ Aura Free works indefinitely with zero time limits or watermarks. **Aura Pro** i
 ## Quick Start & User Guide
 
 ### 1. Installation & First Launch
-1. Install from the **[Microsoft Store](https://apps.microsoft.com/detail/9N6H28S1TZHR)** for zero SmartScreen prompts, or run **`AuraPro-Setup.exe`** / **`AuraPro-Portable.exe`** directly from GitHub Releases.
-2. If Windows SmartScreen displays *"Windows protected your PC"* on standalone `.exe` downloads (common for independent Windows apps without a $400+/yr EV certificate), click **More info → Run anyway**—or verify SHA-256 checksums on the [Releases page](https://github.com/M-FaheemKhan/aura-pro/releases/latest).
-3. Click **Settings** (top-right pill) or press **`Ctrl + ,`** to customize layouts, themes, widgets, and alerts.
+1. Install from the [Microsoft Store](https://apps.microsoft.com/detail/9N6H28S1TZHR), via WinGet (`winget install --id MFaheemKhan.AuraPro -e`), or run `AuraPro-Setup.exe` / `AuraPro-Portable.exe` from [GitHub Releases](https://github.com/M-FaheemKhan/aura-pro/releases/latest).
+2. If Windows SmartScreen displays *"Windows protected your PC"* on standalone `.exe` downloads (standard for independent Windows apps without a $400+/yr EV certificate), click **More info → Run anyway**—or verify SHA-256 checksums on the Releases page.
+3. Click **Settings** (top-right pill) or press `Ctrl + ,` to customize layouts, themes, widgets, and alerts.
 
 ### 2. Setting Up Mini Mode & Ghost Mode
-- Click **Mini** in the top bar (or press **`Ctrl + Shift + M`**) to launch the floating overlay.
-- **Dual-Monitor / Mini Case Screen Setup:** Drag the Mini window (or main canvas using `1920×420`, `1920×160`, or `480×1920` presets) onto your secondary display, open **Settings → Mini**, choose **Dock**, **Pill**, or **Gauges**, and toggle **Lock Position** + **Always on Top**.
-- **Single-Monitor Gaming:** Press **`Ctrl + Shift + G`** to toggle **Ghost Mode** so mouse clicks pass straight through the overlay into your game.
-
-<p align="center">
-  <img width="2559" height="1397" alt="Aura Pro Floating Mini Mode on desktop" src="https://github.com/user-attachments/assets/3826534c-eb8d-4404-9cfc-3fbc79a00e49" />
-  <br />
-  <em>Floating Mini Mode — Keep a slim, glassmorphism sensor overlay (<code>Ctrl + Shift + M</code>) docked on a secondary monitor or floating cleanly over your workspace.</em>
-</p>
+- Click **Mini** in the top bar (or press `Ctrl + Shift + M`) to launch the floating overlay.
+- **Dual-Monitor / Mini Case Screen Setup:** Drag the Mini window (or main canvas using `1920×480`, `1920×160`, or `480×1920` presets) onto your secondary display, open **Settings → Mini**, choose **Dock**, **Pill**, or **Gauges**, and enable **Lock Position + Always on Top**.
+- **Single-Monitor Gaming:** Press `Ctrl + Shift + G` to toggle **Ghost Mode** so mouse clicks pass straight through the overlay into your game.
 
 ### 3. Keyboard Shortcuts
 
@@ -136,13 +185,14 @@ Aura Free works indefinitely with zero time limits or watermarks. **Aura Pro** i
 ### 4. Activating or Moving an Aura Pro License
 1. Open **Settings → System → Aura Pro License** (or click the **FREE** badge at the top of Settings).
 2. Paste your license key from Polar and click **Activate Pro**.
-3. **Switching PCs?** Click **Deactivate on PC** inside **Settings → System** to free your activation slot immediately. If you formatted Windows beforehand, email **[support@auraproapp.com](mailto:support@auraproapp.com)** with your order email for a quick reset.
+3. **Switching PCs?** Click **Deactivate on PC** inside **Settings → System** to free your activation slot immediately. If you formatted Windows beforehand, email [support@auraproapp.com](mailto:support@auraproapp.com) with your order email for a quick reset.
 
 ---
 
 ## Zero-Admin & Optional Admin Sensors
 
 Aura Pro runs cleanly out of the box **without Administrator privileges**:
+
 - **Always Live Without Admin:** CPU Load, CPU Boost GHz, GPU 3D Load, GPU Memory, RAM, Disk Space, Network Down/Up Speed, Laptop Battery, Weather, and Clock.
 - **Optional Admin Access:** Windows restricts direct motherboard CPU pin temperatures, fan RPMs, wattage sensors, and PresentMon FPS capture on standard user accounts. Click **Run Admin** in **Settings → System** whenever you want those additional sensors unlocked, or keep **Hide N/A Sensors** enabled in **Settings → Widgets**.
 
@@ -150,9 +200,9 @@ Aura Pro runs cleanly out of the box **without Administrator privileges**:
 
 ## Comparisons & Setup Guides
 
-- **[Aura Pro vs. MSI Afterburner & RTSS](https://www.auraproapp.com/vs-msi-afterburner/)**
-- **[Aura Pro vs. HWiNFO64 & Rainmeter](https://www.auraproapp.com/vs-hwinfo/)**
-- **[Windows 10 & 11 Sensor Panel Setup Guide](https://www.auraproapp.com/windows-11-sensor-panel/)**
+- [Aura Pro vs. MSI Afterburner & RTSS](https://www.auraproapp.com/)
+- [Aura Pro vs. HWiNFO64 & Rainmeter](https://www.auraproapp.com/)
+- [Windows 10 & 11 Sensor Panel Setup Guide](https://www.auraproapp.com/)
 
 ---
 
@@ -167,8 +217,11 @@ Aura Pro runs cleanly out of the box **without Administrator privileges**:
 
 - **Official Website:** [https://www.auraproapp.com](https://www.auraproapp.com)
 - **Microsoft Store:** [https://apps.microsoft.com/detail/9N6H28S1TZHR](https://apps.microsoft.com/detail/9N6H28S1TZHR)
+- **WinGet Package:** `MFaheemKhan.AuraPro` ([PR #494605](https://github.com/microsoft/winget-pkgs/pull/494605))
 - **Trustpilot Reviews:** [https://www.trustpilot.com/review/auraproapp.com](https://www.trustpilot.com/review/auraproapp.com)
 - **Support & License Help:** [support@auraproapp.com](mailto:support@auraproapp.com)
-- **Documentation:** [Security Policy](./SECURITY.md) · [Privacy Policy](./docs/PRIVACY-POLICY.md) · [Terms & EULA](./docs/EULA.md) · [Third-Party Notices](./docs/THIRD-PARTY-NOTICES.txt) · [License](./LICENSE)
+- **Documentation:** [Security Policy](docs/SECURITY.md) · [Privacy Policy](https://www.auraproapp.com/privacy/) · [Terms & EULA](https://www.auraproapp.com/terms/) · [Third-Party Notices](docs/THIRD_PARTY_NOTICES.md) · [License](LICENSE)
 
-*Copyright © 2026 M. Faheem Khan. All rights reserved. Official releases are published exclusively via the [Microsoft Store](https://apps.microsoft.com/detail/9N6H28S1TZHR), [auraproapp.com](https://www.auraproapp.com), and [github.com/M-FaheemKhan/aura-pro](https://github.com/M-FaheemKhan/aura-pro).*
+---
+
+*Copyright © 2026–2027 M. Faheem Khan. All rights reserved. Official releases are published exclusively via the [Microsoft Store](https://apps.microsoft.com/detail/9N6H28S1TZHR), [WinGet](https://github.com/microsoft/winget-pkgs/pull/494605), [auraproapp.com](https://www.auraproapp.com), and [github.com/M-FaheemKhan/aura-pro](https://github.com/M-FaheemKhan/aura-pro).*
