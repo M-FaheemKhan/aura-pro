@@ -9,6 +9,7 @@
 [![WinGet](https://img.shields.io/badge/WinGet-MFaheemKhan.AuraPro-107C10?style=for-the-badge&logo=windows-terminal&logoColor=white)](https://github.com/microsoft/winget-pkgs/pull/494605)
 [![GitHub Releases](https://img.shields.io/github/v/release/M-FaheemKhan/aura-pro?style=for-the-badge&label=Latest%20Release&color=24292F)](https://github.com/M-FaheemKhan/aura-pro/releases/latest)
 [![Website](https://img.shields.io/badge/Website-auraproapp.com-111827?style=for-the-badge&logo=googlechrome&logoColor=white)](https://www.auraproapp.com/)
+[![YouTube Tour](https://img.shields.io/badge/YouTube-30s_Tour-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/shorts/gxVckSxEfCk)
 
 [Official Website](https://www.auraproapp.com/) · [Microsoft Store](https://apps.microsoft.com/detail/9N6H28S1TZHR) · [GitHub Releases](https://github.com/M-FaheemKhan/aura-pro/releases/latest) · [12 Themes](#12-built-in-themes) · [Free vs. Pro](#free-vs-aura-pro) · [Quick Start](#quick-start--user-guide)
 
@@ -21,6 +22,8 @@
 </picture>
 
 *Aura Pro — 18 live hardware sensors, 12 curated themes, secondary-screen sensor panels, and click-through gaming overlays with under 1% idle CPU.*
+
+[▶ Watch the 30-second Aura Pro product tour on YouTube](https://www.youtube.com/shorts/gxVckSxEfCk)
 
 </div>
 
@@ -63,7 +66,7 @@ Or choose your preferred distribution channel below:
   <tr>
     <td width="50%" align="center">
       <img src="assets/feat-case.webp" alt="Aura Pro PC Case Sensor Panel" width="100%">
-      <br /><sub><b>PC Case Sensor Panels</b> — Purpose-built presets for ultrawide and mini displays (1920×480, 1920×160, 480×1920).</sub>
+      <br /><sub><b>PC Case Sensor Panels</b> — Purpose-built presets for ultrawide and mini displays (1920×420, 1920×160, 480×1920).</sub>
     </td>
     <td width="50%" align="center">
       <img src="assets/feat-gauges.webp" alt="Aura Pro Dial Gauges" width="100%">
@@ -84,7 +87,7 @@ Or choose your preferred distribution channel below:
 - **18 Live Hardware Sensors:** Monitor CPU temperature, load, boost clock, wattage, and fan RPM; GPU temperature, load, clock, VRAM, and wattage; RAM usage, disk space & temps, network up/down speed, battery, weather, clock, and in-game FPS.
 - **Multiple Layouts & 4 Gauge Styles:** Switch between **Overview**, **Grid**, **Split**, and **Ticker** layouts with **Ring**, **Dial**, **Bar**, and **Clean** gauge styles.
 - **Floating Mini Mode & Click-Through Ghost Mode:** Launch a slim floating **Dock**, **Pill**, or **Gauges** overlay (`Ctrl + Shift + M`), and toggle **Ghost Mode** (`Ctrl + Shift + G`) so clicks pass straight through into your game.
-- **Built for Secondary & PC Case Displays:** Dedicated canvas presets (`1920×480`, `1920×160`, `480×1920`) with **Lock Position** and **Always on Top** for 5"–8.8" internal case screens and desk monitors.
+- **Built for Secondary & PC Case Displays:** Dedicated canvas presets (`1920×420`, `1920×160`, `480×1920`) with **Lock Position** and **Always on Top** for 5"–8.8" internal case screens and desk monitors.
 - **Local-First & Lightweight:** Telemetry runs 100% locally with **under 1% idle CPU** and **zero accounts or usage tracking**. *(Optional weather lookups and Polar Pro license activation only connect when used—see the [Privacy Policy](https://www.auraproapp.com/privacy/).)*
 - **Zero-Admin by Default:** Works cleanly out of the box without Administrator privileges, with one-click optional elevation for deep hardware sensors and PresentMon FPS capture.
 
@@ -168,7 +171,7 @@ Aura Pro includes **9 Dark** and **3 Light** handcrafted themes, plus custom wal
 
 ### 2. Setting Up Mini Mode & Ghost Mode
 - Click **Mini** in the top bar (or press `Ctrl + Shift + M`) to launch the floating overlay.
-- **Dual-Monitor / Mini Case Screen Setup:** Drag the Mini window (or main canvas using `1920×480`, `1920×160`, or `480×1920` presets) onto your secondary display, open **Settings → Mini**, choose **Dock**, **Pill**, or **Gauges**, and enable **Lock Position + Always on Top**.
+- **Dual-Monitor / Mini Case Screen Setup:** Drag the Mini window (or main canvas using `1920×420`, `1920×160`, or `480×1920` presets) onto your secondary display, open **Settings → Mini**, choose **Dock**, **Pill**, or **Gauges**, and enable **Lock Position + Always on Top**.
 - **Single-Monitor Gaming:** Press `Ctrl + Shift + G` to toggle **Ghost Mode** so mouse clicks pass straight through the overlay into your game.
 
 ### 3. Keyboard Shortcuts
@@ -218,6 +221,7 @@ Aura Pro runs cleanly out of the box **without Administrator privileges**:
 - **Official Website:** [https://www.auraproapp.com](https://www.auraproapp.com)
 - **Microsoft Store:** [https://apps.microsoft.com/detail/9N6H28S1TZHR](https://apps.microsoft.com/detail/9N6H28S1TZHR)
 - **WinGet Package:** `MFaheemKhan.AuraPro` ([PR #494605](https://github.com/microsoft/winget-pkgs/pull/494605))
+- **YouTube Tour:** [https://www.youtube.com/shorts/gxVckSxEfCk](https://www.youtube.com/shorts/gxVckSxEfCk)
 - **Trustpilot Reviews:** [https://www.trustpilot.com/review/auraproapp.com](https://www.trustpilot.com/review/auraproapp.com)
 - **Support & License Help:** [support@auraproapp.com](mailto:support@auraproapp.com)
 - **Documentation:** [Security Policy](docs/SECURITY.md) · [Privacy Policy](https://www.auraproapp.com/privacy/) · [Terms & EULA](https://www.auraproapp.com/terms/) · [Third-Party Notices](docs/THIRD_PARTY_NOTICES.md) · [License](LICENSE)
